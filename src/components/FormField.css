@@ -1,0 +1,31 @@
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.field__label {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.field__required {
+  margin-left: 3px;
+  color: var(--color-danger);
+}
+
+.field__error,
+.field__hint {
+  margin: 0;
+  font-size: 0.75rem;
+}
+
+.field__error {
+  color: var(--color-danger);
+}
+
+.field__hint {
+  color: var(--color-text-muted);
+}

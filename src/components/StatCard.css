@@ -1,0 +1,82 @@
+.stat-card {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 20px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.stat-card__content {
+  min-width: 0;
+}
+
+.stat-card__label {
+  margin: 0;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--color-text-muted);
+}
+
+.stat-card__value {
+  margin: 6px 0 0;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.stat-card__hint {
+  margin: 6px 0 0;
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+}
+
+.stat-card__icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  background: var(--tone-bg);
+  color: var(--tone-color);
+}
+
+.stat-card--primary {
+  --tone-color: var(--color-primary);
+  --tone-bg: var(--color-primary-soft);
+}
+
+.stat-card--applied {
+  --tone-color: var(--status-applied);
+  --tone-bg: var(--status-applied-bg);
+}
+
+.stat-card--interview {
+  --tone-color: var(--status-interview);
+  --tone-bg: var(--status-interview-bg);
+}
+
+.stat-card--offer {
+  --tone-color: var(--status-offer);
+  --tone-bg: var(--status-offer-bg);
+}
+
+@media (max-width: 520px) {
+  .stat-card {
+    padding: 16px;
+  }
+
+  .stat-card__value {
+    font-size: 1.625rem;
+  }
+
+  .stat-card__icon {
+    width: 36px;
+    height: 36px;
+  }
+}

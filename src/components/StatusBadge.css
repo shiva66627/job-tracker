@@ -1,0 +1,45 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.5;
+  white-space: nowrap;
+  color: var(--badge-color);
+  background: var(--badge-bg);
+}
+
+.badge__dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.badge--applied {
+  --badge-color: var(--status-applied);
+  --badge-bg: var(--status-applied-bg);
+}
+
+.badge--assessment {
+  --badge-color: var(--status-assessment);
+  --badge-bg: var(--status-assessment-bg);
+}
+
+.badge--interview {
+  --badge-color: var(--status-interview);
+  --badge-bg: var(--status-interview-bg);
+}
+
+.badge--offer {
+  --badge-color: var(--status-offer);
+  --badge-bg: var(--status-offer-bg);
+}
+
+.badge--rejected {
+  --badge-color: var(--status-rejected);
+  --badge-bg: var(--status-rejected-bg);
+}
