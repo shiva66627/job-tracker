@@ -4,6 +4,8 @@ A clean, responsive dashboard for tracking job applications, built with **React*
 There is no backend, database or external API. Your data is saved in the browser's
 **localStorage**, so it is still there after you refresh or reopen the page.
 
+**Live demo:** <https://shiva66627.github.io/job-tracker/>
+
 ## Features
 
 - **Add, edit and delete** applications with company, role, location, application date,
@@ -49,6 +51,17 @@ Open the URL printed in the terminal (usually <http://localhost:5173>).
 | `npm run build`   | Create an optimised production build in `dist/`   |
 | `npm run preview` | Serve the production build locally                |
 | `npm run lint`    | Lint the source code with oxlint                  |
+
+## Deployment (GitHub Pages)
+
+Every push to `main` is deployed to GitHub Pages by
+[`.github/workflows/deploy.yml`](.github/workflows/deploy.yml), which installs
+dependencies, lints, builds and publishes the `dist/` folder.
+
+GitHub Pages serves the site from `/<repo-name>/`, so the workflow builds with
+`BASE_PATH=/<repo-name>/` (read by `vite.config.js`). Locally, the app is served from `/`.
+Pages must be set to use GitHub Actions as its source
+(**Settings → Pages → Build and deployment → Source: GitHub Actions**).
 
 ## Project structure
 
